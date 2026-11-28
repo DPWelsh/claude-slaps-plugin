@@ -1,0 +1,16 @@
+{
+  "name": "routiq",
+  "owner": {
+    "name": "routiq.",
+    "url": "https://claudeslaps.com"
+  },
+  "description": "routiq. for Claude Code: buy and install the Claude Slaps Mac app from one command.",
+  "plugins": [
+    {
+      "name": "slaps",
+      "source": "./",
+      "description": "Install Claude Slaps, the Mac app that keeps you working while Claude works: pay once (US$1.99) in your browser, and Claude downloads, installs and unlocks it.",
+      "homepage": "https://claudeslaps.com"
+    }
+  ]
+}
